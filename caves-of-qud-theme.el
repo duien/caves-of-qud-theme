@@ -128,7 +128,7 @@
   (org-hide (:foreground viridian))
   (org-block-begin-line (:foreground dark-gray))
   (org-block-end-line (:inherit 'org-block-begin-line))
-  (org-ellipsis (:inherit 'shadow :background viridian :underline nil :weight 'normal)) ;; TODO weight
+  (org-ellipsis (:inherit 'shadow :background viridian :underline nil :weight 'reset :slant 'reset))
   (org-headline-todo (:weight 'reset :slant 'reset :foreground lighter-gray))
   (org-headline-done (:inherit '(italic) :weight 'reset :foreground dark-gray))
   (org-todo (:foreground viridian :background dark-gray :inherit 'bold))
