@@ -251,7 +251,7 @@
   (magit-section-child-count (:foreground gray))
   ;; (magit-section-heading-selection (:extend t :foreground persimmon))
   ;; (magit-section-secondary-heading (:weight 'bold :extend t))
-  (magit-section-heading (:weight 'bold :extend t :foreground yellow))
+  (magit-section-heading (:extend t :foreground yellow :inherit '(bold)))
   (magit-section-highlight (:extend t :background darker-gray))
 
   ))
